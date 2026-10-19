@@ -40,7 +40,7 @@ const INDUSTRIES = [
 
 const IndustryCard = ({ icon: Icon, title }) => (
   <div className="flex flex-col items-center justify-center gap-3">
-    <Icon className="text-3xl text-[#7C3AED] md:text-3xl" />
+    <Icon className="text-xl text-[#7C3AED] md:text-xl" />
     <p className="text-sm text-gray-900">{title}</p>
   </div>
 );
@@ -101,7 +101,7 @@ export const StructuredProductTeams = () => {
       </div>
       {/* Trusted By */}
 
-      <div className="mt-8 bg-white p-2 pb-4 shadow-sm md:mt-14 md:px-0 md:py-1">
+      <div className="mt-8 bg-white p-2 pb-2 shadow-sm md:mt-14 md:px-0 md:py-1">
         <h3 className="mb-2 text-center text-sm font-semibold uppercase text-gray-900">
           Trusted By Startups Building
         </h3>
