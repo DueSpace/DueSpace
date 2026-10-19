@@ -36,7 +36,7 @@ export const NavBar = () => {
   return (
     <>
       {/* Original Main Navigation Header */}
-      <header className="mx-auto  mb-10 flex w-[95%] max-w-2xl items-center justify-between bg-white py-3 pr-3 font-sans relative z-40 md:mb-6 md:h-auto md:max-w-full md:w-full md:px-3 md:py-2.5">
+      <header className="mx-auto  mb-10 flex w-[95%] max-w-2xl items-center justify-between py-3 pr-3 font-sans relative z-40 md:mb-6 md:h-auto md:max-w-full md:w-full md:px-10 md:py-3">
         {/* Company logo */}
         <Link to="/">
           <img src={Due} alt="DueSpace Logo" className="w-25" />
