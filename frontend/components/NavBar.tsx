@@ -33,11 +33,12 @@ export const NavBar = () => {
   }, [isOpen]);
 
   const navLinks = [
-    { name: "Join Our Network", path: "https://join.duespace.com", external: true },
+    
     { name: "Services", path: "/services", external: false },
     { name: "Get in Touch", path: "/get-in-touch", external: false },
     { name: "Community", path: "/community", external: false },
     { name: "Our Story", path: "/our-story", external: false },
+    { name: "Join Our Network", path: "https://join.duespace.com", external: true },
   ];
 
   return (
